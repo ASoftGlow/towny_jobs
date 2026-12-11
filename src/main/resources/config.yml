@@ -1,0 +1,8 @@
+# runs the clean command on load
+auto-clean: true
+boosts:
+  # boosts for towns with all the same job
+  mono:
+    Money: 1.0
+    Exp: 1.0
+    Points: 1.0

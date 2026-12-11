@@ -1,0 +1,10 @@
+name: TownyJobs
+main: dev.asoftglow.townyjobs.TownyJobs
+version: ${project.version}
+author: ASoftGlow
+api-version: 1.14
+depend: [ Jobs, Towny, LuckPerms ]
+folia-supported: true
+commands:
+  clean:
+    permission: admin.manage.serverpermission
